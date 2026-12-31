@@ -1,0 +1,714 @@
+{
+  "company": {
+    "name": "Tarangini Packaging Private Limited",
+    "disclosure": "This company and every figure are made up.",
+    "incorporation_date": "2016-07-11",
+    "incorporation_source": "record-000001",
+    "cin": null,
+    "status": null,
+    "category": null,
+    "directors_from_records": [
+      "Meera Joshi",
+      "Farah Khan"
+    ],
+    "directors_caveat": "Reconstructed from supplied events; current statutory status is not independently verified.",
+    "latest_financial_year": "2024-25",
+    "total_original_filings": 19
+  },
+  "summary": [
+    {
+      "title": "A recorded beginning",
+      "text": "Tarangini Packaging Private Limited has an incorporation record dated 2016-07-11.",
+      "record_ids": [
+        "record-000001"
+      ]
+    },
+    {
+      "title": "Capital, then change",
+      "text": "The records include a share allotment and later director changes. These are recorded milestones, not evidence of the reason for financial changes.",
+      "record_ids": [
+        "record-000006",
+        "record-000011",
+        "record-000012"
+      ]
+    },
+    {
+      "title": "The latest financial chapter",
+      "text": "FY 2024-25 records revenue of INR 112460000.0 and profit/loss of INR 10230000.0. Comparisons require care: a missing year and unusually large revenue changes limit the story.",
+      "record_ids": [
+        "record-000019"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2016",
+      "events": [
+        {
+          "record_id": "record-000001",
+          "filing_id": "S1001",
+          "form": "Incorporation",
+          "filed": "2016-07-11",
+          "financial_year": null,
+          "description": "The supplied incorporation record marks the beginning of the company story.",
+          "has_issues": false,
+          "financial_selection": null
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "events": [
+        {
+          "record_id": "record-000002",
+          "filing_id": "S1014",
+          "form": "Accounts",
+          "filed": "2017-10-28",
+          "financial_year": "2016-17",
+          "description": "Accounts filed for FY 2016-17. Filing date and reporting period are distinct.",
+          "has_issues": false,
+          "financial_selection": null
+        },
+        {
+          "record_id": "record-000003",
+          "filing_id": "S1015",
+          "form": "Annual return",
+          "filed": "2017-11-26",
+          "financial_year": "2016-17",
+          "description": "Annual return filed for FY 2016-17.",
+          "has_issues": false,
+          "financial_selection": null
+        }
+      ]
+    },
+    {
+      "year": "2018",
+      "events": [
+        {
+          "record_id": "record-000004",
+          "filing_id": "S1042",
+          "form": "Accounts",
+          "filed": "2018-10-30",
+          "financial_year": "2017-18",
+          "description": "Accounts filed for FY 2017-18. Filing date and reporting period are distinct.",
+          "has_issues": false,
+          "financial_selection": null
+        },
+        {
+          "record_id": "record-000005",
+          "filing_id": "S1043",
+          "form": "Annual return",
+          "filed": "2018-11-29",
+          "financial_year": "2017-18",
+          "description": "Annual return filed for FY 2017-18.",
+          "has_issues": false,
+          "financial_selection": null
+        }
+      ]
+    },
+    {
+      "year": "2019",
+      "events": [
+        {
+          "record_id": "record-000006",
+          "filing_id": "S1077",
+          "form": "Share allotment",
+          "filed": "2019-02-15",
+          "financial_year": null,
+          "description": "A share allotment is recorded. It does not by itself establish business expansion.",
+          "has_issues": false,
+          "financial_selection": null
+        },
+        {
+          "record_id": "record-000015",
+          "filing_id": "S1190",
+          "form": "Loan repaid",
+          "filed": "2019-06-30",
+          "financial_year": null,
+          "description": "A loan repayment is recorded. Its date needs review against the supplied registration.",
+          "has_issues": true,
+          "financial_selection": null
+        },
+        {
+          "record_id": "record-000007",
+          "filing_id": "S1081",
+          "form": "Accounts",
+          "filed": "2019-10-29",
+          "financial_year": "2018-19",
+          "description": "Accounts filed for FY 2018-19. Filing date and reporting period are distinct.",
+          "has_issues": true,
+          "financial_selection": null
+        }
+      ]
+    },
+    {
+      "year": "2020",
+      "events": [
+        {
+          "record_id": "record-000009",
+          "filing_id": "S1102",
+          "form": "Loan registered",
+          "filed": "2020-01-20",
+          "financial_year": null,
+          "description": "A loan registration is recorded; this is not an independently verified outstanding balance.",
+          "has_issues": false,
+          "financial_selection": null
+        },
+        {
+          "record_id": "record-000011",
+          "filing_id": "S1130",
+          "form": "Director left",
+          "filed": "2020-12-02",
+          "financial_year": null,
+          "description": "Arvind Rao left, according to the supplied record.",
+          "has_issues": false,
+          "financial_selection": null
+        },
+        {
+          "record_id": "record-000012",
+          "filing_id": "S1131",
+          "form": "Director joined",
+          "filed": "2020-12-02",
+          "financial_year": null,
+          "description": "Farah Khan joined, according to the supplied record.",
+          "has_issues": false,
+          "financial_selection": null
+        }
+      ]
+    },
+    {
+      "year": "2021",
+      "events": [
+        {
+          "record_id": "record-000010",
+          "filing_id": "S1129",
+          "form": "Accounts",
+          "filed": "2021-01-12",
+          "financial_year": "2019-20",
+          "description": "Accounts filed for FY 2019-20. Filing date and reporting period are distinct.",
+          "has_issues": false,
+          "financial_selection": null
+        }
+      ]
+    },
+    {
+      "year": "2022",
+      "events": [
+        {
+          "record_id": "record-000013",
+          "filing_id": "S1166",
+          "form": "Accounts",
+          "filed": "2022-10-27",
+          "financial_year": "2021-22",
+          "description": "Accounts filed for FY 2021-22. Filing date and reporting period are distinct.",
+          "has_issues": true,
+          "financial_selection": "superseded"
+        },
+        {
+          "record_id": "record-000014",
+          "filing_id": "S1171",
+          "form": "Accounts",
+          "filed": "2022-12-15",
+          "financial_year": "2021-22",
+          "description": "Accounts filed for FY 2021-22. Filing date and reporting period are distinct.",
+          "has_issues": true,
+          "financial_selection": "selected_revision"
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "events": [
+        {
+          "record_id": "record-000016",
+          "filing_id": "S1204",
+          "form": "Accounts",
+          "filed": "2023-10-29",
+          "financial_year": "2022-23",
+          "description": "Accounts filed for FY 2022-23. Filing date and reporting period are distinct.",
+          "has_issues": false,
+          "financial_selection": null
+        },
+        {
+          "record_id": "record-000017",
+          "filing_id": "S1205",
+          "form": "Annual return",
+          "filed": "2023-11-28",
+          "financial_year": "2022-23",
+          "description": "Annual return filed for FY 2022-23.",
+          "has_issues": false,
+          "financial_selection": null
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "events": [
+        {
+          "record_id": "record-000018",
+          "filing_id": "S1239",
+          "form": "Accounts",
+          "filed": "2024-10-30",
+          "financial_year": "2023-24",
+          "description": "Accounts filed for FY 2023-24. Filing date and reporting period are distinct.",
+          "has_issues": true,
+          "financial_selection": null
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "events": [
+        {
+          "record_id": "record-000019",
+          "filing_id": "S1266",
+          "form": "Accounts",
+          "filed": "2025-10-30",
+          "financial_year": "2024-25",
+          "description": "Accounts filed for FY 2024-25. Filing date and reporting period are distinct.",
+          "has_issues": true,
+          "financial_selection": null
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "title": "The strongest recorded top line",
+      "text": "The highest revenue among the selected supplied accounts. This is a recorded peak, not a forecast.",
+      "value_inr": "112460000.0",
+      "period": "2024-25",
+      "tone": "positive",
+      "record_ids": [
+        "record-000019"
+      ]
+    },
+    {
+      "title": "Profitability has not been linear",
+      "text": "Losses are recorded in FY 2016-17, FY 2019-20. The filings do not establish their causes.",
+      "value_inr": "-2260000.0",
+      "period": "2019-20",
+      "tone": "neutral",
+      "record_ids": [
+        "record-000002",
+        "record-000010"
+      ]
+    },
+    {
+      "title": "A number worth a second look",
+      "text": "Large revenue changes trigger a review. We retain the declared units rather than assuming an error or presenting the change as confirmed business growth.",
+      "value_inr": null,
+      "period": "2023-24, 2024-25",
+      "tone": "warning",
+      "record_ids": [
+        "record-000018",
+        "record-000019"
+      ]
+    }
+  ],
+  "financials": {
+    "currency": "INR",
+    "precision": "Decimal values serialized as strings; display rounding only.",
+    "years": [
+      {
+        "financial_year": "2016-17",
+        "revenue_inr": "1840000",
+        "profit_inr": "-310000",
+        "profit_margin_pct": "-16.84782608695652173913043478",
+        "revenue_growth_pct": null,
+        "source_record_id": "record-000002",
+        "status": "available"
+      },
+      {
+        "financial_year": "2017-18",
+        "revenue_inr": "9640000.0",
+        "profit_inr": "410000.0",
+        "profit_margin_pct": "4.253112033195020746887966805",
+        "revenue_growth_pct": "423.9130434782608695652173913",
+        "source_record_id": "record-000004",
+        "status": "available"
+      },
+      {
+        "financial_year": "2018-19",
+        "revenue_inr": "21470000.0",
+        "profit_inr": "1820000.0",
+        "profit_margin_pct": "8.476944573823940381928272007",
+        "revenue_growth_pct": "122.7178423236514522821576763",
+        "source_record_id": "record-000007",
+        "status": "available"
+      },
+      {
+        "financial_year": "2019-20",
+        "revenue_inr": "19830000.0",
+        "profit_inr": "-2260000.0",
+        "profit_margin_pct": "-11.39687342410489157841654060",
+        "revenue_growth_pct": "-7.638565440149045179319981369",
+        "source_record_id": "record-000010",
+        "status": "available"
+      },
+      {
+        "financial_year": "2020-21",
+        "revenue_inr": null,
+        "profit_inr": null,
+        "profit_margin_pct": null,
+        "revenue_growth_pct": null,
+        "source_record_id": null,
+        "status": "unavailable"
+      },
+      {
+        "financial_year": "2021-22",
+        "revenue_inr": "41290000.0",
+        "profit_inr": "2980000.0",
+        "profit_margin_pct": "7.217243884717849358198110923",
+        "revenue_growth_pct": null,
+        "source_record_id": "record-000014",
+        "status": "available"
+      },
+      {
+        "financial_year": "2022-23",
+        "revenue_inr": "63800000.00",
+        "profit_inr": "5400000.00",
+        "profit_margin_pct": "8.463949843260188087774294671",
+        "revenue_growth_pct": "54.51683216275127149430854929",
+        "source_record_id": "record-000016",
+        "status": "available"
+      },
+      {
+        "financial_year": "2023-24",
+        "revenue_inr": "891000.00",
+        "profit_inr": "77000.00",
+        "profit_margin_pct": "8.641975308641975308641975309",
+        "revenue_growth_pct": "-98.60344827586206896551724138",
+        "source_record_id": "record-000018",
+        "status": "available",
+        "comparison_caveat": "Large change; supplied units retained. Verify with original accounts."
+      },
+      {
+        "financial_year": "2024-25",
+        "revenue_inr": "112460000.0",
+        "profit_inr": "10230000.0",
+        "profit_margin_pct": "9.096567668504357104748354971",
+        "revenue_growth_pct": "12521.77328843995510662177329",
+        "source_record_id": "record-000019",
+        "status": "available",
+        "comparison_caveat": "Large change; supplied units retained. Verify with original accounts."
+      }
+    ],
+    "latest": {
+      "financial_year": "2024-25",
+      "revenue_inr": "112460000.0",
+      "profit_inr": "10230000.0",
+      "profit_margin_pct": "9.096567668504357104748354971",
+      "revenue_growth_pct": "12521.77328843995510662177329",
+      "source_record_id": "record-000019",
+      "status": "available",
+      "comparison_caveat": "Large change; supplied units retained. Verify with original accounts."
+    },
+    "highest_revenue": {
+      "financial_year": "2024-25",
+      "revenue_inr": "112460000.0",
+      "profit_inr": "10230000.0",
+      "profit_margin_pct": "9.096567668504357104748354971",
+      "revenue_growth_pct": "12521.77328843995510662177329",
+      "source_record_id": "record-000019",
+      "status": "available",
+      "comparison_caveat": "Large change; supplied units retained. Verify with original accounts."
+    }
+  },
+  "data_quality": {
+    "statistics": {
+      "total_original_records": 19,
+      "accepted_records": 18,
+      "excluded_records": 1,
+      "duplicate_records": 1,
+      "invalid_records": 0,
+      "records_with_issues": 7,
+      "incomplete_records": 0,
+      "record_issue_count": 7,
+      "dataset_issue_count": 2,
+      "unresolved_conflict_periods": 0,
+      "selected_financial_records": 8
+    },
+    "definitions": {
+      "accepted_records": "Structurally valid, distinct records; may include review issues and historical superseded accounts.",
+      "excluded_records": "Duplicate plus structurally invalid records; total = accepted + excluded.",
+      "incomplete_records": "Records missing a required date, accounts period, unit, or financial amount. Unreported company metadata is separate.",
+      "issue_counts": "Issue counts can overlap on records. Dataset-level issues are counted separately.",
+      "unresolved_conflict_periods": "Distinct accounts periods with no supported unique filing selection."
+    },
+    "issues": [
+      {
+        "issue_id": "record-000007:date_format:filed",
+        "record_id": "record-000007",
+        "type": "date_format",
+        "field": "filed",
+        "original_value": "29/10/2019",
+        "reason": "Day/month/year date needs ISO normalization.",
+        "handling": "Normalize to 2019-10-29; retain original.",
+        "calculation_effect": "None.",
+        "resolution_status": "resolved"
+      },
+      {
+        "issue_id": "record-000008:duplicate:id",
+        "record_id": "record-000008",
+        "type": "duplicate",
+        "field": "id",
+        "original_value": "S1081",
+        "reason": "Same identity and content after date normalization.",
+        "handling": "Keep record-000007 as canonical; preserve both originals.",
+        "calculation_effect": "Duplicate excluded from calculations and timeline.",
+        "resolution_status": "resolved"
+      },
+      {
+        "issue_id": "record-000013:revised_accounts:financial_year",
+        "record_id": "record-000013",
+        "type": "revised_accounts",
+        "field": "financial_year",
+        "original_value": "2021-22",
+        "reason": "Multiple distinct accounts filings cover FY 2021-22.",
+        "handling": "Use explicitly marked latest revision record-000014; retain earlier accounts.",
+        "calculation_effect": "Only selected revision contributes.",
+        "resolution_status": "resolved"
+      },
+      {
+        "issue_id": "record-000014:revised_accounts:financial_year",
+        "record_id": "record-000014",
+        "type": "revised_accounts",
+        "field": "financial_year",
+        "original_value": "2021-22",
+        "reason": "Multiple distinct accounts filings cover FY 2021-22.",
+        "handling": "Use explicitly marked latest revision record-000014; retain earlier accounts.",
+        "calculation_effect": "Only selected revision contributes.",
+        "resolution_status": "resolved"
+      },
+      {
+        "issue_id": "record-000015:chronology_review:filed",
+        "record_id": "record-000015",
+        "type": "chronology_review",
+        "field": "filed",
+        "original_value": "2019-06-30",
+        "reason": "Repayment predates the supplied registration with matching lender and amount; no loan identifier proves linkage.",
+        "handling": "Keep both events at recorded dates; do not infer a corrected date or loan balance.",
+        "calculation_effect": "No balance or repayment conclusion calculated.",
+        "resolution_status": "open"
+      },
+      {
+        "issue_id": "record-000018:magnitude_review:unit",
+        "record_id": "record-000018",
+        "type": "magnitude_review",
+        "field": "unit",
+        "original_value": "lakhs",
+        "reason": "Consecutive-year revenue falls at least 90% or grows at least 1,000%; this is a review heuristic, not proof of error.",
+        "handling": "Retain explicitly supplied unit and amount. Do not silently change lakhs to crores.",
+        "calculation_effect": "Calculated comparison is retained with a review caveat.",
+        "resolution_status": "open"
+      },
+      {
+        "issue_id": "record-000019:magnitude_review:unit",
+        "record_id": "record-000019",
+        "type": "magnitude_review",
+        "field": "unit",
+        "original_value": "lakhs",
+        "reason": "Consecutive-year revenue falls at least 90% or grows at least 1,000%; this is a review heuristic, not proof of error.",
+        "handling": "Retain explicitly supplied unit and amount. Do not silently change lakhs to crores.",
+        "calculation_effect": "Calculated comparison is retained with a review caveat.",
+        "resolution_status": "open"
+      }
+    ],
+    "dataset_issues": [
+      {
+        "type": "source_order",
+        "reason": "Source is not ordered by filing date.",
+        "handling": "Sort a separate timeline; keep original positions unchanged.",
+        "resolution_status": "resolved"
+      },
+      {
+        "type": "missing_period",
+        "periods": [
+          "2020-21"
+        ],
+        "reason": "No eligible accounts supplied for these reporting periods.",
+        "handling": "Show gaps; do not interpolate or calculate YoY growth across them.",
+        "resolution_status": "open"
+      }
+    ],
+    "source_sha256": "ba2e47f2f4185975d3f34483f1397baf8e0a6db06c57d84d1baddd862dadff1c"
+  },
+  "featured_filings": [
+    {
+      "record_id": "record-000015",
+      "source_index": 14,
+      "original": {
+        "id": "S1190",
+        "form": "Loan repaid",
+        "filed": "2019-06-30",
+        "financial_year": null,
+        "lender": "Sample Bank",
+        "amount_inr": 12000000
+      },
+      "normalized": {
+        "id": "S1190",
+        "form": "Loan repaid",
+        "filed": "2019-06-30",
+        "financial_year": null,
+        "revenue_inr": null,
+        "profit_inr": null
+      },
+      "validation_status": "accepted",
+      "financial_eligible": false,
+      "issues": [
+        {
+          "issue_id": "record-000015:chronology_review:filed",
+          "record_id": "record-000015",
+          "type": "chronology_review",
+          "field": "filed",
+          "original_value": "2019-06-30",
+          "reason": "Repayment predates the supplied registration with matching lender and amount; no loan identifier proves linkage.",
+          "handling": "Keep both events at recorded dates; do not infer a corrected date or loan balance.",
+          "calculation_effect": "No balance or repayment conclusion calculated.",
+          "resolution_status": "open"
+        }
+      ]
+    },
+    {
+      "record_id": "record-000016",
+      "source_index": 15,
+      "original": {
+        "id": "S1204",
+        "form": "Accounts",
+        "filed": "2023-10-29",
+        "financial_year": "2022-23",
+        "unit": "crores",
+        "revenue": 6.38,
+        "profit": 0.54
+      },
+      "normalized": {
+        "id": "S1204",
+        "form": "Accounts",
+        "filed": "2023-10-29",
+        "financial_year": "2022-23",
+        "revenue_inr": "63800000.00",
+        "profit_inr": "5400000.00"
+      },
+      "validation_status": "accepted",
+      "financial_eligible": true,
+      "issues": []
+    },
+    {
+      "record_id": "record-000017",
+      "source_index": 16,
+      "original": {
+        "id": "S1205",
+        "form": "Annual return",
+        "filed": "2023-11-28",
+        "financial_year": "2022-23",
+        "shareholders": 5
+      },
+      "normalized": {
+        "id": "S1205",
+        "form": "Annual return",
+        "filed": "2023-11-28",
+        "financial_year": "2022-23",
+        "revenue_inr": null,
+        "profit_inr": null
+      },
+      "validation_status": "accepted",
+      "financial_eligible": false,
+      "issues": []
+    },
+    {
+      "record_id": "record-000018",
+      "source_index": 17,
+      "original": {
+        "id": "S1239",
+        "form": "Accounts",
+        "filed": "2024-10-30",
+        "financial_year": "2023-24",
+        "unit": "lakhs",
+        "revenue": 8.91,
+        "profit": 0.77
+      },
+      "normalized": {
+        "id": "S1239",
+        "form": "Accounts",
+        "filed": "2024-10-30",
+        "financial_year": "2023-24",
+        "revenue_inr": "891000.00",
+        "profit_inr": "77000.00"
+      },
+      "validation_status": "accepted",
+      "financial_eligible": true,
+      "issues": [
+        {
+          "issue_id": "record-000018:magnitude_review:unit",
+          "record_id": "record-000018",
+          "type": "magnitude_review",
+          "field": "unit",
+          "original_value": "lakhs",
+          "reason": "Consecutive-year revenue falls at least 90% or grows at least 1,000%; this is a review heuristic, not proof of error.",
+          "handling": "Retain explicitly supplied unit and amount. Do not silently change lakhs to crores.",
+          "calculation_effect": "Calculated comparison is retained with a review caveat.",
+          "resolution_status": "open"
+        }
+      ]
+    },
+    {
+      "record_id": "record-000019",
+      "source_index": 18,
+      "original": {
+        "id": "S1266",
+        "form": "Accounts",
+        "filed": "2025-10-30",
+        "financial_year": "2024-25",
+        "unit": "lakhs",
+        "revenue": 1124.6,
+        "profit": 102.3
+      },
+      "normalized": {
+        "id": "S1266",
+        "form": "Accounts",
+        "filed": "2025-10-30",
+        "financial_year": "2024-25",
+        "revenue_inr": "112460000.0",
+        "profit_inr": "10230000.0"
+      },
+      "validation_status": "accepted",
+      "financial_eligible": true,
+      "issues": [
+        {
+          "issue_id": "record-000019:magnitude_review:unit",
+          "record_id": "record-000019",
+          "type": "magnitude_review",
+          "field": "unit",
+          "original_value": "lakhs",
+          "reason": "Consecutive-year revenue falls at least 90% or grows at least 1,000%; this is a review heuristic, not proof of error.",
+          "handling": "Retain explicitly supplied unit and amount. Do not silently change lakhs to crores.",
+          "calculation_effect": "Calculated comparison is retained with a review caveat.",
+          "resolution_status": "open"
+        }
+      ]
+    }
+  ],
+  "filters": {
+    "financial_years": [
+      "2016-17",
+      "2017-18",
+      "2018-19",
+      "2019-20",
+      "2021-22",
+      "2022-23",
+      "2023-24",
+      "2024-25"
+    ],
+    "categories": [
+      "Accounts",
+      "Annual return",
+      "Director joined",
+      "Director left",
+      "Incorporation",
+      "Loan registered",
+      "Loan repaid",
+      "Share allotment"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# Landing-page illustration
+
+Created with the built-in image-generation tool. Saved project asset: `frontend/public/images/filings-to-insights.png` (1536 × 1024 PNG). It is an original decorative illustration, not a company fact or data visualization.
+
+## Final generation prompt
+
+Use case: stylized-concept. Asset: premium corporate financial storytelling website illustration, landscape 3:2 composition. Create an original polished playful 3D clay-and-paper sculpture of official filing documents transforming into one luminous cobalt blue open book, with a small mint translucent magnifying glass resting against the book and a peach folded paper ribbon looping behind. A few ivory paper sheets float lightly above the book. A small orange orb and mint sphere balance the composition. Calm pale ice-blue studio background matching #edf2ff, soft contact shadows, tactile matte surfaces with subtle translucent glass details, refined editorial product illustration, clean geometric forms. Composition: single cohesive sculptural arrangement centered with generous clean space around all edges, three-quarter isometric view. Palette cobalt #315CF5, deep navy, soft mint #C6E5D5, peach #F2C9AD, warm white. No text, numbers, logos, charts, coins, currency, people, badges, watermark or UI elements. Professional, inviting, restrained, appropriate for understanding company records, not a generic fintech stock image.
