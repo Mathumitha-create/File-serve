@@ -38,7 +38,7 @@ The implementation was built and tested on the workspace's Node 20.10.0. New ins
 
 ## Product
 
-- Letter-by-letter headline reveal and a fan of source-backed filing cards inspired by the supplied reference video's composition.
+- A white crosshair hero with softly drifting lavender/purple/peach lighting, mouse parallax, a gradient headline, staggered entrances and source-backed filing cards. Scroll-triggered typing remains on the story section headings.
 - Company overview, deterministic 60-second summary, and source-linked business insights.
 - Full-width, responsive chapters: read each page from top to bottom, then scroll again to turn one complete page to the right. Returning left lands at the previous chapter’s bottom. Chapter arrows, links, keyboard controls and mobile gestures are supported.
 - Revenue/profit, consecutive-year growth, and margin charts; period filters, visibility toggles, exact INR table, and filing references.
@@ -135,7 +135,7 @@ Browser checks use installed Google Chrome; see [frontend/README.md](frontend/RE
 
 ## Design and motion
 
-The supplied 43-second reference was inspected for overlapping cards, editorial typography, stacked compositions, and scroll-driven movement. The interface adapts those motifs to company records and financial evidence. No reference artwork, branding, audio, or footage is embedded. An original generated illustration adds floating and pointer-tilt motion to the landing page; its prompt and provenance are documented in [frontend/design/image-prompt.md](frontend/design/image-prompt.md). A decorative cursor halo and additional hover effects are disabled or simplified for touch and reduced motion.
+The supplied 43-second reference was inspected for overlapping cards, editorial typography, stacked compositions, and scroll-driven movement. The interface adapts those motifs to company records and financial evidence. No reference artwork, branding, audio, or footage is embedded. The earlier generated illustration was removed from the rendered hero at the user’s request; the current backdrop uses CSS gradients and a small inline SVG pattern. A decorative cursor halo and additional hover effects are disabled or simplified for touch and reduced motion.
 
 Framer Motion owns letter/reveal/count transforms. GSAP choreographs the central filing card into a fan, and uses separate hero wrappers to gather the fan into a stack on scroll. The vertical company timeline follows scrolling inside its own chapter; the libraries do not compete over the same element's transform. ScrollTrigger instances are cleaned up. At every screen size, the current chapter scrolls vertically first. At its bottom, a further scroll turns to the next complete chapter on the right; at its top, reverse scrolling returns to the previous chapter’s bottom. Anchors, focus, financial controls, and source dialogs remain functional. Long chapters remain in place until their lower content has been displayed. A gesture safeguard prevents rapid wheel input from skipping multiple pages. Each chapter fits the viewport width, including on mobile, with no oversized mobile slides. Reduced motion keeps the horizontal layout and disables animated movement and entrances. Google Fonts are optional with local fallbacks; the app remains functional if font delivery fails.
 

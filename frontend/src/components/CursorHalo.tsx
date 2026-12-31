@@ -14,7 +14,7 @@ export default function CursorHalo() {
       if (!media.matches || event.pointerType === 'touch') return
       x.set(event.clientX); y.set(event.clientY); setVisible(true)
       const target = event.target instanceof Element ? event.target : null
-      setActive(Boolean(target?.closest('a, button, summary, select, .card-hover, .hero-illustration')))
+      setActive(Boolean(target?.closest('a, button, summary, select, input, .card-hover')))
     }
     const hide = () => setVisible(false)
     update(); media.addEventListener('change',update)
@@ -24,7 +24,11 @@ export default function CursorHalo() {
     return () => { media.removeEventListener('change',update); window.removeEventListener('pointermove',move); document.documentElement.removeEventListener('pointerleave',hide); window.removeEventListener('blur',hide) }
   },[x,y])
   if (!enabled) return null
-  return <motion.div className="cursor-halo" aria-hidden="true" style={{left:smoothX,top:smoothY}}
-    animate={{opacity:visible?1:0,width:active?52:25,height:active?52:25,backgroundColor:active?'rgba(49,92,245,0.07)':'rgba(49,92,245,0)'}}
-    transition={{duration:.22}}/>
+  return <motion.div className="cursor-halo" aria-hidden="true" data-active={active}
+    style={{x:smoothX,y:smoothY}} animate={{opacity:visible?1:0}} transition={{duration:.18}}>
+    <span className="cursor-ring-position">
+      <motion.span className="cursor-ring" animate={{scale:active?1.65:1,backgroundColor:active?'rgba(132,80,199,0.1)':'rgba(132,80,199,0.025)'}} transition={{type:'spring',stiffness:300,damping:25}}/>
+    </span>
+    <span className="cursor-dot"/>
+  </motion.div>
 }

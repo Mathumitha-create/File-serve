@@ -35,11 +35,11 @@ On Vercel choose `frontend` as the root, `npm run build` as the build command, a
 
 ## Motion
 
-- Headlines reveal individual letters over about two seconds; screen readers receive intact words.
+- The hero heading fades upward with staggered description/actions; important words use a slowly animated purple gradient. Other section headings keep their scroll-triggered typing reveal with intact screen-reader text.
 - The latest filing appears alone as a tilted central card; the other filing cards emerge from behind it and spread into a fan in about two seconds. GSAP animates the entrance on the cards and uses separate parent wrappers to gather the fan back into a stack on scroll. Reduced-motion users see the settled fan immediately.
 - Timeline progress and active-year tracking follow native vertical scrolling inside the company-journey chapter, with listener cleanup.
 - Reveals and financial counts respect reduced-motion preferences. The site remains usable without animation.
-- Financial charts preserve gaps; exact values and filing sources are available in Table mode.
+- Revenue/profit charts begin drawing when their persistent chart region enters the viewport. The observer remains mounted when switching tables and filters. Charts preserve gaps; exact values and filing sources are available in Table mode.
 
 The supplied reference video's composition and motion were inspected. No artwork, branding, audio, or video from the reference is embedded.
 
@@ -50,3 +50,9 @@ Each chapter fits the screen width. Scroll down to read all its content; once yo
 On mobile, swipe vertically to read. A new upward swipe at the bottom turns to the next chapter; a downward swipe at the top returns to the previous chapter. Horizontal swipes and the bottom arrow buttons provide direct page selection. Horizontal gestures inside financial tables remain available for reading table columns.
 
 The indicator changes between “Read down” and “Next page”. Section links and chapter arrows can jump directly. Keyboard Up/Down and Page Up/Down read the current chapter; Left/Right choose chapters; Home/End reach the beginning/end. Reduced-motion users keep the same reading order with instant page turns. Navigation height is measured so the chapter viewport fits beneath both desktop and mobile headers.
+
+## Ambient hero components
+
+`AmbientBackdrop.tsx` provides the decorative crosshair grid, CSS radial-gradient light layers, spring-smoothed pointer depth and subtle within-page scroll parallax. It uses motion values rather than React state for pointer frames, pauses the light loops offscreen, and disables motion under reduced-motion preferences. Blur is static; light movement uses transforms. No videos, models, canvas render loops, external assets, or new dependencies are added. These choices target smooth compositing; a fixed frame rate is not guaranteed across devices.
+
+`heroMotion.ts` shares entrance variants. `ScrollCue.tsx` reads farther down the hero before allowing the existing link to advance to the overview. The primary CTA directly navigates to the overview through the existing page-turn controller. Overview snapshot cards and filing totals reuse `CountUp` with API values and original-source buttons. No backend processing or dataset content changes.

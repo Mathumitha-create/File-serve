@@ -110,3 +110,34 @@ Updated HorizontalStory, Journey, Navigation, the chapter CSS, browser regressio
 Verification actually executed: 12 frontend unit/component tests passed. Production TypeScript/Vite builds passed. Focused browser runs passed chapter reading/turning and reverse navigation, financial filters/source dialogs, filing deep links/search, mobile width and reduced motion, real mobile touch swipes, rapid-wheel protection, and desktop/mobile/financial-page accessibility. The initial rapid-wheel test exposed that slow-delivered events were being treated as new gestures; that guard was corrected and its rerun passed. The final mobile/reduced-motion and native-touch rerun passed both tests in 15.0s.
 
 Independent Chrome layout checks at 360, 390, 768 and 1440 px found no within-chapter horizontal overflow or runtime errors. Screenshots of the mobile chapter's top, bottom and subsequent page are in frontend/artifacts/read-first-mobile-*.png.
+
+## Premium ambient hero and evidence-led story entry
+
+Added a clean white crosshair-grid hero with lavender, purple and peach radial-gradient lights. CSS keyframes move the light layers continuously while Framer Motion springs add restrained pointer and scroll parallax. The loops pause when the backdrop leaves the viewport. Reduced motion disables movement, and forced-colour mode restores plain readable heading text. No new dependencies, image/video assets, or heavy models were introduced. The previously removed illustration stays absent.
+
+The hero now uses staggered fade/up entrances for the heading, description, buttons and scroll cue. Important text has an animated purple gradient. The primary action has a restrained glow/hover state and uses the existing overview navigation. A reusable downward cue reads the hero before advancing to the overview. Filing fan opening, tap-to-lift, vertical chapter reading and subsequent rightward page turns remain intact.
+
+Added source-linked latest-revenue/profit overview cards using existing API values and CountUp. Filing totals also count up. Financial charts now wait for viewport entry and remount their animation once on entry; a stable observer wrapper survives table/filter changes. Calculations, missing-year gaps, financial selection rules and original-record references remain unchanged.
+
+Reusable additions: `components/AmbientBackdrop.tsx`, `components/ScrollCue.tsx`, and `animations/heroMotion.ts`. Updated Hero, Overview, Financials, CSS, READMEs and focused browser coverage in `tests/e2e/ambient-hero.spec.ts`.
+
+Reference inspection: the provided FileSure URL was readable through web retrieval, but the live browser view showed a security-verification page. The implementation follows the user's supplied visual requirements and creates an original composition; no claim is made that the inaccessible live animation was reproduced.
+
+Actual final verification:
+
+- Production TypeScript/Vite build passed; Vite completed in 5.36s.
+- All 12 frontend tests passed in 3.45s.
+- Eight selected browser regressions passed in 46.9s: pointer-following lights and offscreen pause; overview counters and source inspection; chart entry animation and filters/table switching; desktop/mobile reduced-motion accessibility; five-width layouts; read-before-turn and reverse navigation; real mobile swipes; and the filing fan opening/gathering.
+- The initial mobile check found the fan's deliberate rotated-card overhang contributed to the chapter scroll width. The scene now clips side overhang while preserving vertical hover elevation; phone/tablet/desktop overflow checks pass.
+- Dataset SHA-256 remains `ba2e47f2f4185975d3f34483f1397baf8e0a6db06c57d84d1baddd862dadff1c`; the source file is unchanged. No backend files or business-calculation rules were modified.
+
+Final screenshots are in `frontend/artifacts/ambient-hero-desktop-final.png` and `ambient-hero-mobile-final.png`. Animations use lightweight compositing techniques, but device-independent 60 FPS is a target, not a measured guarantee.
+
+
+### Reference-inspired right-side lighting and cursor refinement
+
+The homepage now concentrates its drifting lavender and violet lights toward the upper right, with peach light at the lower right. Mobile positions retain readable white space around the heading and controls. The cursor follower uses a small purple dot and spring-driven ring that expands over interactive elements. Position and scale animate with transforms; the native cursor remains available. Touch and reduced-motion modes omit the decorative follower. Existing card tap elevation and chapter navigation remain intact.
+
+The public FileSure page was inspected through web retrieval. Its live browser view again displayed security verification, so exact matching of its current animated styling could not be confirmed. This implementation adapts the requested colours and motion to the project's original company-story layout.
+
+Production build and all 12 frontend tests passed. Browser checks cover pointer following, interactive cursor expansion, offscreen light pausing, chart entry, mobile/desktop accessibility and reduced motion, five viewport widths and mobile card selection. Preview captures: `frontend/artifacts/hero-right-light-desktop.png` and `frontend/artifacts/hero-right-light-mobile.png`. No dependencies, backend logic or dataset content changed; the filings.json SHA-256 remains `ba2e47f2f4185975d3f34483f1397baf8e0a6db06c57d84d1baddd862dadff1c`.

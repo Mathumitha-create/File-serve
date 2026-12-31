@@ -11,6 +11,13 @@ test('ambient lights drift, follow the pointer and pause outside the hero',async
   await expect(page.locator('.light-lavender')).toHaveCSS('animation-play-state','running')
   await expect(page.locator('.ambient-grid')).not.toHaveCSS('background-image','none')
   await page.mouse.move(1200,320)
+  const cursor=page.locator('.cursor-halo')
+  await expect(cursor).toHaveCSS('opacity','1')
+  await expect.poll(()=>cursor.evaluate(el=>new DOMMatrixReadOnly(getComputedStyle(el).transform).m41)).toBeGreaterThan(1150)
+  await page.getByRole('link',{name:'Explore company story',exact:true}).hover()
+  await expect(cursor).toHaveAttribute('data-active','true')
+  await page.mouse.move(1200,320)
+  await expect(cursor).toHaveAttribute('data-active','false')
   await expect.poll(()=>page.locator('.ambient-pointer').evaluate(el=>Math.abs(new DOMMatrixReadOnly(getComputedStyle(el).transform).m41))).toBeGreaterThan(5)
   await page.getByRole('link',{name:'Explore company story',exact:true}).click()
   await expect.poll(()=>page.locator('#overview').evaluate(el=>Math.abs(el.getBoundingClientRect().left))).toBeLessThan(3)
@@ -48,6 +55,7 @@ for(const width of [390,1440]){
     await page.emulateMedia({reducedMotion:'reduce'})
     await page.goto('/')
     await expect(page.locator('.hero h1')).toBeVisible()
+    await expect(page.locator('.cursor-halo')).toHaveCount(0)
     await expect(page.locator('.hero h1')).toHaveCSS('opacity','1')
     await expect(page.locator('.light-lavender')).toHaveCSS('animation-name','none')
     await expect(page.locator('.hero-gradient')).toHaveCSS('animation-name','none')
@@ -62,3 +70,18 @@ for(const width of [390,1440]){
     expect(snapshot.violations).toEqual([])
   })
 }
+
+test('hero and financial snapshot fit phone, tablet and desktop widths',async({page})=>{
+  await page.emulateMedia({reducedMotion:'reduce'})
+  for(const width of [360,390,768,1024,1440]){
+    await page.setViewportSize({width,height:900})
+    await page.goto('/')
+    await expect(page.locator('.hero h1')).toBeVisible()
+    expect(await page.locator('#top').evaluate(el=>el.scrollWidth<=el.clientWidth+1),`hero overflow at ${width}px`).toBe(true)
+    await page.getByRole('link',{name:'Explore company story',exact:true}).click()
+    const snapshot=page.locator('.overview-financial-snapshot')
+    await snapshot.scrollIntoViewIfNeeded()
+    expect(await page.locator('#overview').evaluate(el=>el.scrollWidth<=el.clientWidth+1),`overview overflow at ${width}px`).toBe(true)
+    await expect(snapshot).toContainText('₹11.25 Cr')
+  }
+})
